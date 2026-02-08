@@ -674,5 +674,10 @@ async def spawn(
 
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server"""
     app.run()
+
+
+if __name__ == "__main__":
+    main()

@@ -1,11 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
 [project]
-name = "frida-mcp"
+name = "iflow-mcp_zhizhuodemao-frida-mcp"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 dependencies = [
     "frida==16.2.1",
     "mcp[cli,fastmcp]>=1.13.1",
     "pydantic>=2.11.7",
 ]
+
+[project.scripts]
+frida-mcp = "frida_mcp:main"
+
+[tool.setuptools]
+py-modules = ["frida_mcp", "device_manager", "kill_process"]
